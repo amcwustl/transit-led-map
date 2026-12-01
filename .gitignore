@@ -1,0 +1,85 @@
+# ---- Private, local-only material -------------------------------------------
+# Design notes, decision history, session handoffs, order details, vendor images.
+docs/local/
+notes/
+*.local.md
+HANDOFF*.md
+PROJECT_NOTES*.md
+
+# ---- Secrets and per-machine configuration ----------------------------------
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.*
+config.local.*
+wpa_supplicant.conf
+# Raspberry Pi Imager / first-boot files that carry wifi and login details
+firstrun.sh
+userconf.txt
+network-config
+user-data
+
+# ---- Runtime caches ----------------------------------------------------------
+# Route shapes and live transit data fetched by the simulator; rebuilt on start.
+.cache/
+*.log
+
+# ---- Python ------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+
+# ---- Raspberry Pi / LED matrix library ---------------------------------------
+# A local checkout or build of hzeller/rpi-rgb-led-matrix is not vendored here.
+rpi-rgb-led-matrix/
+*.o
+*.so
+*.img
+*.img.xz
+
+# ---- Scratch output ----------------------------------------------------------
+out.png
+/screenshots/
+tmp/
+*.tmp
+*.bak
+*.orig
+
+# ---- Editors and tools -------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.claude/
+CLAUDE.local.md
+
+# ---- Operating system --------------------------------------------------------
+.DS_Store
+.AppleDouble
+._*
+Thumbs.db
+desktop.ini
+
+# ---- This project ------------------------------------------------------------
+# Your own stops and API key. config.example.toml is the committed template.
+/config.toml
+# The browser simulator is not published yet. It is versioned in its own
+# repository inside this folder. Remove this line to publish it.
+/simulator/

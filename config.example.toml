@@ -1,0 +1,42 @@
+# Transit LED Map configuration.
+#
+# Copy this file to config.toml and edit it. config.toml is gitignored, so your
+# own stops and API key never leave your machine. Without a config.toml the
+# example values below are used.
+
+[onebusaway]
+# The shared "TEST" key works but is heavily rate limited. A personal key is
+# free; see docs/data-sources.md. The OBA_KEY environment variable overrides this.
+key = "TEST"
+
+# The stop each screen shows arrival times for, and rings on the map.
+#   id    OneBusAway stop id (see docs/data-sources.md for how to find one)
+#   dir   the route direction that stop is served by: 0 or 1
+#   name  shown on the board. Keep it short: about 18 characters fit on the
+#         Route 45 screen, 13 on the E Line and 9 on Link
+#   dest  shown under the name
+
+# Route 45 has one entry per direction; the control page switches between them.
+[stops."45:uw"]
+id = "1_35600"
+dir = 1
+name = "85th & 15th NW"
+dest = "to UW"
+
+[stops."45:lh"]
+id = "1_37081"
+dir = 0
+name = "85th & 15th NW"
+dest = "to Loyal Heights"
+
+[stops.E]
+id = "1_75408"
+dir = 1
+name = "Aurora & 46th"
+dest = "to Downtown"
+
+[stops.LINK]
+id = "40_1108"
+dir = 0
+name = "Westlake"
+dest = "southbound"
